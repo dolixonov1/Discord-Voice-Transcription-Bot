@@ -1,0 +1,16 @@
+# Discord
+discord.py>=2.3.2
+
+# HTTP client
+httpx>=0.27.0
+
+# Speech-to-text (local Whisper — comment out if using OpenAI API only)
+openai-whisper>=20231117
+# GPU acceleration (optional — uncomment if you have a CUDA GPU)
+# torch>=2.2.0+cu121
+
+# OpenAI API (needed for backend=openai, also pulled in by openai-whisper)
+openai>=1.12.0
+
+# Audio processing (required by Whisper for format conversion)
+ffmpeg-python>=0.2.0
